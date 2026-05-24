@@ -1,0 +1,6 @@
+browser-use>=0.12.7
+langchain-ollama>=0.2.0
+playwright>=1.49.0
+streamlit>=1.42.0
+pydantic>=2.10.0
+python-dotenv>=1.0.1

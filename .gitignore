@@ -1,0 +1,20 @@
+# Auth — contains raw session tokens, never commit
+auth_session.json
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Playwright artifacts
+playwright-report/
+test-results/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
